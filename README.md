@@ -33,7 +33,7 @@ The Fusion file has the whole goose. If you just want to see how the hip works, 
 
 I made a two-layer 2.5 oz copper PCB for the STM32H723, radio, servos and both motor drivers. Each side gets its own 8.4 V buck converter for the leg servos and a third converter supplies 5 V. 
 
-![Goober's Trace Routing](docs/images/Screenshot 2026-12-04 111928.png
+![Goober's Trace Routing](docs/images/Screenshot 2026-12-04 111928.png)
 
 ![Goober’s PCB from above](docs/images/pcb.png)
 
