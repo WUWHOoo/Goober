@@ -31,6 +31,8 @@ To train the model, I relied on Google's CoLab. [Walking notebook](https://colab
 
 The Fusion file has the whole goose. If you just want to see how the hip works, the gearbox has its own STEP file. The actuator ZIP has the printable pieces, down to the little shim for the encoder. [Fusion assembly](CAD/Goober.f3d) · [Gearbox STEP](CAD/Cyloidal%20Drive.step) · [Actuator STLs](CAD/Goober-Actuator-v3-STLs.zip)
 
+I’ve exported the printed parts individually, including the left and right legs. [Browse the STEP files](CAD/Printed-STEP) · [Download all 33 as a ZIP](CAD/Goober-printed-STEP.zip)
+
 I made a two-layer 2.5 oz copper PCB for the STM32H723, radio, servos and both motor drivers. Each side gets its own 8.4 V buck converter for the leg servos and a third converter supplies 5 V. 
 
 ![Goober's Trace Routing](docs/images/trace.png)
